@@ -1,0 +1,15 @@
+{
+  "title": "角色管理",
+  "subtitle": "基于 RBAC 配置角色及其可访问的菜单与按钮权限。",
+  "createRole": "新增角色",
+  "editRole": "编辑角色与权限",
+  "systemBuiltIn": "系统内置",
+  "noDescription": "暂无描述",
+  "grantedAll": "已授权全部权限",
+  "grantedCount": "已授权 {count} 项权限",
+  "name": "角色名称",
+  "slug": "角色标识 (Slug)",
+  "description": "描述",
+  "permissionsHint": "权限勾选（勾选菜单自动联动子权限）",
+  "deleteConfirm": "确认要删除角色「{name}」吗？"
+}

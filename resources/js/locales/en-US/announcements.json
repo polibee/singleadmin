@@ -1,0 +1,22 @@
+{
+  "title": "Announcements",
+  "subtitle": "Publish system announcements delivered to every administrator's notification bell.",
+  "create": "New Announcement",
+  "edit": "Edit Announcement",
+  "colTitle": "Title",
+  "colLevel": "Level",
+  "colStatus": "Status",
+  "colPublishedAt": "Published At",
+  "content": "Content",
+  "levelInfo": "Info",
+  "levelSuccess": "Success",
+  "levelWarning": "Warning",
+  "published": "Published",
+  "draft": "Draft",
+  "publishNow": "Publish immediately (visible to all admins)",
+  "deleteConfirm": "Delete announcement \"{title}\"?",
+  "bellTitle": "Notifications",
+  "markAllRead": "Mark all read",
+  "markRead": "Mark read",
+  "noNotifications": "No announcements yet"
+}

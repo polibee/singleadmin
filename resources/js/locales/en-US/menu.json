@@ -1,0 +1,15 @@
+{
+  "dashboard_view": "Dashboard",
+  "system_dir": "System",
+  "users_view": "Users",
+  "roles_view": "Roles",
+  "menus_view": "Menus & Perms",
+  "dictionaries_view": "Dictionaries",
+  "announcements_view": "Announcements",
+  "settings_view": "Settings",
+  "audit_logs_view": "Audit Logs",
+  "login_logs_view": "Login Logs",
+  "cron_jobs_view": "Cron Jobs",
+  "media_view": "Media Library",
+  "profile_view": "Profile"
+}

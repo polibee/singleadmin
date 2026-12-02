@@ -1,0 +1,20 @@
+{
+  "title": "Scheduled Cron Jobs",
+  "subtitle": "Manage background cron jobs with live enable/disable toggles, manual runs, and execution history.",
+  "create": "New Task",
+  "edit": "Edit Task",
+  "colName": "Task Name",
+  "colCommand": "Handler",
+  "colCron": "Cron Expression",
+  "colLastRun": "Last Run",
+  "colOutput": "Last Output",
+  "runNow": "Run Now",
+  "toggle": "Toggle",
+  "statusIdle": "Idle",
+  "statusSuccess": "Success",
+  "statusFailed": "Failed",
+  "description": "Description",
+  "cronHint": "Standard 5-field cron: min hour dom month dow (e.g. 0 3 * * * for 3:00 AM daily)",
+  "enableNow": "Enable schedule",
+  "deleteConfirm": "Delete scheduled task \"{name}\"?"
+}

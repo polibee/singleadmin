@@ -1,0 +1,18 @@
+{
+  "title": "Data Dictionaries",
+  "subtitle": "Manage reusable enumerations and dropdown options without hardcoding constants.",
+  "createType": "New Dictionary",
+  "editType": "Edit Dictionary",
+  "createItem": "Add Item",
+  "editItem": "Edit Item",
+  "typeName": "Dictionary Name",
+  "typeCode": "Code",
+  "description": "Description",
+  "itemLabel": "Label",
+  "itemValue": "Value",
+  "badgeColor": "Badge Style",
+  "sort": "Sort",
+  "selectHint": "Select a dictionary on the left to manage its items",
+  "deleteTypeConfirm": "Delete dictionary \"{name}\" and all its items?",
+  "deleteItemConfirm": "Delete dictionary item \"{label}\"?"
+}

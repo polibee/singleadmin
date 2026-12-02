@@ -1,0 +1,13 @@
+{
+  "title": "操作审计日志",
+  "subtitle": "自动记录所有后台写操作（密码与敏感字段已自动脱敏）。",
+  "searchPlaceholder": "搜索路径、IP 或载荷...",
+  "allMethods": "全部方法",
+  "colTime": "时间",
+  "colActor": "操作人",
+  "colMethodPath": "方法 / 路径",
+  "colStatusDuration": "状态 / 耗时",
+  "colPayload": "载荷",
+  "empty": "暂无审计日志",
+  "payloadTitle": "请求载荷详情（已脱敏）"
+}

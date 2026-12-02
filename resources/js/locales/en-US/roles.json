@@ -1,0 +1,15 @@
+{
+  "title": "Role Management",
+  "subtitle": "Configure RBAC roles with menu and button-level permissions.",
+  "createRole": "New Role",
+  "editRole": "Edit Role & Permissions",
+  "systemBuiltIn": "Built-in",
+  "noDescription": "No description",
+  "grantedAll": "All permissions granted",
+  "grantedCount": "{count} permissions granted",
+  "name": "Role Name",
+  "slug": "Role Slug",
+  "description": "Description",
+  "permissionsHint": "Permissions (selecting a menu cascades to its buttons)",
+  "deleteConfirm": "Delete role \"{name}\"?"
+}

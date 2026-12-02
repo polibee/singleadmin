@@ -1,0 +1,11 @@
+{
+  "title": "系统设置",
+  "subtitle": "动态管理站点基础信息与安全配置，保存后实时同步全局。",
+  "saveSettings": "保存配置",
+  "labels": {
+    "site_name": "站点名称",
+    "site_description": "站点描述",
+    "site_footer": "页脚版权",
+    "login_rate_limit": "登录频率限制（次/分钟）"
+  }
+}

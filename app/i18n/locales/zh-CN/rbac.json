@@ -1,0 +1,12 @@
+{
+  "roles.created": "角色创建成功",
+  "roles.updated": "角色更新成功",
+  "roles.deleted": "角色已删除",
+  "roles.not_found": "角色不存在",
+  "roles.system_protected": "系统内置角色不可删除",
+  "menus.created": "菜单权限已创建",
+  "menus.updated": "菜单权限已更新",
+  "menus.deleted": "节点已删除",
+  "menus.not_found": "节点不存在",
+  "menus.has_children": "请先删除该节点下的子节点"
+}

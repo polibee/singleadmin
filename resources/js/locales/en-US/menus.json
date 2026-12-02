@@ -1,0 +1,20 @@
+{
+  "title": "Menus & Permissions",
+  "subtitle": "Manage dynamic sidebar navigation items and button-level permission codes.",
+  "createNode": "New Node",
+  "editNode": "Edit Menu / Permission",
+  "addChild": "Add Child Permission",
+  "colName": "Name",
+  "colType": "Type",
+  "colCode": "Permission Code",
+  "colPath": "Path",
+  "colSort": "Sort",
+  "typeDirectory": "Directory",
+  "typeMenu": "Menu",
+  "typeButton": "Button",
+  "parentNode": "Parent Node",
+  "rootNode": "Top Level",
+  "iconLabel": "Icon Name (Lucide)",
+  "visibleInSidebar": "Visible in sidebar navigation",
+  "deleteConfirm": "Delete node \"{name}\"?"
+}

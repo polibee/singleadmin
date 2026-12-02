@@ -1,0 +1,51 @@
+version: 2
+
+project_name: go-singleadmin
+
+before:
+  hooks:
+    - npm ci
+    - npm run build
+    - go mod tidy
+
+builds:
+  - id: go-singleadmin
+    main: .
+    binary: go-singleadmin
+    env:
+      - CGO_ENABLED=0
+    flags:
+      - -trimpath
+    ldflags:
+      - -s -w
+    goos:
+      - linux
+      - windows
+      - darwin
+    goarch:
+      - amd64
+      - arm64
+
+archives:
+  - id: default
+    formats:
+      - tar.gz
+    format_overrides:
+      - goos: windows
+        formats:
+          - zip
+    files:
+      - .env.example
+      - README.md
+      - LICENSE
+
+checksum:
+  name_template: checksums.txt
+
+changelog:
+  sort: asc
+  filters:
+    exclude:
+      - '^docs:'
+      - '^test:'
+      - '^chore:'

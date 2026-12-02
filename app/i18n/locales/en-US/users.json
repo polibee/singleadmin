@@ -1,0 +1,17 @@
+{
+  "created": "User created successfully",
+  "updated": "User updated successfully",
+  "deleted": "User moved to trash",
+  "restored": "User restored from trash",
+  "force_deleted": "User permanently deleted",
+  "not_found": "User not found",
+  "cannot_disable_self": "You cannot disable your own account",
+  "cannot_delete_self": "You cannot delete your own account",
+  "cannot_delete_super": "Protected super admin account cannot be deleted",
+  "batch_empty": "Please select at least one user",
+  "batch_self_protected": "Current account is protected; no changes applied",
+  "batch_activated": "Activated {count} users",
+  "batch_deactivated": "Deactivated selected standard admins",
+  "batch_deleted": "Deleted selected standard admins",
+  "batch_unsupported": "Unsupported batch action"
+}

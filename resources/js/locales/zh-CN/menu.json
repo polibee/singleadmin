@@ -1,0 +1,15 @@
+{
+  "dashboard_view": "工作台",
+  "system_dir": "系统管理",
+  "users_view": "用户管理",
+  "roles_view": "角色管理",
+  "menus_view": "菜单权限",
+  "dictionaries_view": "数据字典",
+  "announcements_view": "站内公告",
+  "settings_view": "系统设置",
+  "audit_logs_view": "操作日志",
+  "login_logs_view": "登录日志",
+  "cron_jobs_view": "定时任务",
+  "media_view": "媒体库",
+  "profile_view": "个人中心"
+}

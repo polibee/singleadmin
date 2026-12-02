@@ -1,0 +1,9 @@
+{
+  "logout": "Sign Out",
+  "searchPlaceholder": "Quick jump...",
+  "dashboard": "Dashboard",
+  "profile": "Profile",
+  "superAdmin": "Super Admin",
+  "toggleTheme": "Toggle theme",
+  "collapseSidebar": "Toggle sidebar"
+}

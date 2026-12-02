@@ -1,0 +1,12 @@
+{
+  "roles.created": "Role created successfully",
+  "roles.updated": "Role updated successfully",
+  "roles.deleted": "Role deleted successfully",
+  "roles.not_found": "Role not found",
+  "roles.system_protected": "System built-in role cannot be deleted",
+  "menus.created": "Menu/permission created successfully",
+  "menus.updated": "Menu/permission updated successfully",
+  "menus.deleted": "Node deleted successfully",
+  "menus.not_found": "Node not found",
+  "menus.has_children": "Please delete child nodes first"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "登录日志",
+  "subtitle": "记录所有管理员登录成功与失败明细，便于安全审计与异常排查。",
+  "searchPlaceholder": "搜索邮箱、IP 或原因...",
+  "allResults": "全部结果",
+  "successOnly": "登录成功",
+  "failedOnly": "登录失败",
+  "colTime": "时间",
+  "colEmail": "登录邮箱",
+  "colResult": "结果",
+  "colReason": "说明",
+  "colIp": "IP 地址",
+  "colUa": "客户端 UA",
+  "empty": "暂无登录记录"
+}

@@ -1,0 +1,11 @@
+{
+  "name_required": "请输入姓名",
+  "name_too_long": "姓名长度不能超过 50 个字符",
+  "updated": "个人资料已更新",
+  "save_failed": "保存失败，请稍后重试",
+  "current_password_required": "请输入当前密码",
+  "password_min": "新密码长度不能少于 6 位",
+  "password_mismatch": "两次输入的新密码不一致",
+  "password_updated": "密码修改成功",
+  "password_failed": "密码更新失败"
+}

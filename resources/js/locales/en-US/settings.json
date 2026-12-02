@@ -1,0 +1,11 @@
+{
+  "title": "System Settings",
+  "subtitle": "Manage site metadata and security settings with live global sync.",
+  "saveSettings": "Save Settings",
+  "labels": {
+    "site_name": "Site Name",
+    "site_description": "Site Description",
+    "site_footer": "Footer Copyright",
+    "login_rate_limit": "Login Rate Limit (attempts/min)"
+  }
+}

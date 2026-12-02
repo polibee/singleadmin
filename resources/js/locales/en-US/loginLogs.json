@@ -1,0 +1,15 @@
+{
+  "title": "Login Logs",
+  "subtitle": "Track successful and failed administrator sign-in attempts for security auditing.",
+  "searchPlaceholder": "Search email, IP, or reason...",
+  "allResults": "All Results",
+  "successOnly": "Success",
+  "failedOnly": "Failed",
+  "colTime": "Timestamp",
+  "colEmail": "Email",
+  "colResult": "Result",
+  "colReason": "Reason",
+  "colIp": "IP Address",
+  "colUa": "User Agent",
+  "empty": "No login logs yet"
+}

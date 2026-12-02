@@ -1,0 +1,11 @@
+{
+  "name_required": "Please enter your name",
+  "name_too_long": "Name cannot exceed 50 characters",
+  "updated": "Profile updated successfully",
+  "save_failed": "Failed to save profile",
+  "current_password_required": "Please enter your current password",
+  "password_min": "New password must be at least 6 characters",
+  "password_mismatch": "Password confirmation does not match",
+  "password_updated": "Password updated successfully",
+  "password_failed": "Failed to update password"
+}

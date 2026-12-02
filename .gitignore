@@ -1,0 +1,17 @@
+.idea
+.vscode
+.DS_Store
+.env
+.env.*
+!.env.example
+storage
+tests/feature/storage
+tmp
+dist
+node_modules
+public/build/*
+!public/build/.gitkeep
+*.exe
+*.db
+*.db-wal
+*.db-shm

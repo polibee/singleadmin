@@ -1,0 +1,15 @@
+{
+  "title": "媒体库",
+  "subtitle": "集中管理上传的图片与附件，支持一键复制外链与安全清理。",
+  "uploadLabel": "上传新文件到媒体库",
+  "searchPlaceholder": "搜索文件名或类型...",
+  "copyUrl": "复制链接",
+  "empty": "媒体库为空，拖拽或点击上方区域上传第一个文件。",
+  "deleteConfirm": "确认要永久删除文件「{name}」吗？",
+  "preview": "查看大图",
+  "zoomIn": "放大",
+  "zoomOut": "缩小",
+  "rotate": "旋转 90°",
+  "resetZoom": "重置缩放",
+  "download": "下载原图"
+}

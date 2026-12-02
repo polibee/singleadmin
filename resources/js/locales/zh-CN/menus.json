@@ -1,0 +1,20 @@
+{
+  "title": "菜单与权限管理",
+  "subtitle": "管理侧边栏动态导航菜单及页面按钮级权限点。",
+  "createNode": "新增节点",
+  "editNode": "编辑菜单/权限",
+  "addChild": "添加子权限",
+  "colName": "名称",
+  "colType": "类型",
+  "colCode": "权限标识",
+  "colPath": "路径",
+  "colSort": "排序",
+  "typeDirectory": "目录",
+  "typeMenu": "菜单",
+  "typeButton": "按钮权限",
+  "parentNode": "上级节点",
+  "rootNode": "顶级节点",
+  "iconLabel": "图标名称（Lucide）",
+  "visibleInSidebar": "在左侧导航菜单中显示",
+  "deleteConfirm": "确认要删除节点「{name}」吗？"
+}

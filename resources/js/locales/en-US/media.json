@@ -1,0 +1,15 @@
+{
+  "title": "Media Library",
+  "subtitle": "Manage uploaded images and attachments with one-click URL copy and safe cleanup.",
+  "uploadLabel": "Upload new file to Media Library",
+  "searchPlaceholder": "Search filename or MIME type...",
+  "copyUrl": "Copy URL",
+  "empty": "Media library is empty. Drag or click above to upload your first file.",
+  "deleteConfirm": "Permanently delete file \"{name}\"?",
+  "preview": "Preview image",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "rotate": "Rotate 90°",
+  "resetZoom": "Reset zoom",
+  "download": "Download"
+}

@@ -1,0 +1,15 @@
+pre-commit:
+  parallel: true
+  commands:
+    go-fmt:
+      glob: "*.go"
+      run: gofmt -l {staged_files}
+    go-vet:
+      glob: "*.go"
+      run: go vet ./...
+    fe-typecheck:
+      glob: "resources/js/**/*.{ts,vue}"
+      run: npm run typecheck
+    fe-lint:
+      glob: "resources/js/**/*.{ts,vue}"
+      run: npm run lint

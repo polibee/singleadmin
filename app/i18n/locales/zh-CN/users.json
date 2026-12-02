@@ -1,0 +1,17 @@
+{
+  "created": "用户创建成功",
+  "updated": "用户更新成功",
+  "deleted": "用户已移入回收站",
+  "restored": "用户已从回收站恢复",
+  "force_deleted": "用户已彻底删除",
+  "not_found": "用户不存在",
+  "cannot_disable_self": "不能禁用当前登录账号",
+  "cannot_delete_self": "不能删除当前登录账号",
+  "cannot_delete_super": "受保护的超级管理员账号不可删除",
+  "batch_empty": "请先勾选要操作的用户",
+  "batch_self_protected": "当前登录账号受保护，未执行操作",
+  "batch_activated": "已批量启用 {count} 个用户",
+  "batch_deactivated": "已批量禁用选中的普通管理员",
+  "batch_deleted": "已批量删除选中的普通管理员",
+  "batch_unsupported": "不支持的批量操作类型"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Audit Logs",
+  "subtitle": "Automatically records all admin write operations with sensitive fields masked.",
+  "searchPlaceholder": "Search path, IP, or payload...",
+  "allMethods": "All Methods",
+  "colTime": "Timestamp",
+  "colActor": "Actor",
+  "colMethodPath": "Method / Path",
+  "colStatusDuration": "Status / Duration",
+  "colPayload": "Payload",
+  "empty": "No audit logs recorded yet",
+  "payloadTitle": "Request Payload (Sanitized)"
+}

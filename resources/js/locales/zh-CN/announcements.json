@@ -1,0 +1,22 @@
+{
+  "title": "站内公告与通知",
+  "subtitle": "发布系统通知与运维公告，已发布公告将自动推送至管理员顶栏铃铛。",
+  "create": "发布公告",
+  "edit": "编辑公告",
+  "colTitle": "公告标题",
+  "colLevel": "级别",
+  "colStatus": "发布状态",
+  "colPublishedAt": "发布时间",
+  "content": "公告内容",
+  "levelInfo": "普通通知",
+  "levelSuccess": "更新喜讯",
+  "levelWarning": "重要警告",
+  "published": "已发布",
+  "draft": "草稿",
+  "publishNow": "立即发布（对所有管理员可见）",
+  "deleteConfirm": "确认删除公告「{title}」吗？",
+  "bellTitle": "通知中心",
+  "markAllRead": "全部已读",
+  "markRead": "标为已读",
+  "noNotifications": "暂无站内公告"
+}

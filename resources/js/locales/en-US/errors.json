@@ -1,0 +1,5 @@
+{
+  "pageTitle": "Error {status}",
+  "defaultMessage": "Request failed or page not found",
+  "backToDashboard": "Back to Dashboard"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "数据字典管理",
+  "subtitle": "统一维护系统枚举与下拉选项，避免业务代码硬编码常量。",
+  "createType": "新增字典类型",
+  "editType": "编辑字典类型",
+  "createItem": "新增字典项",
+  "editItem": "编辑字典项",
+  "typeName": "字典名称",
+  "typeCode": "字典编码",
+  "description": "说明",
+  "itemLabel": "显示标签",
+  "itemValue": "字典值",
+  "badgeColor": "样式色系",
+  "sort": "排序",
+  "selectHint": "请从左侧选择一个字典类型查看字典项",
+  "deleteTypeConfirm": "确认删除字典类型「{name}」及其所有字典项吗？",
+  "deleteItemConfirm": "确认删除字典项「{label}」吗？"
+}

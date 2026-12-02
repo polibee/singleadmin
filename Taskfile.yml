@@ -1,0 +1,78 @@
+version: '3'
+
+vars:
+  BINARY_NAME: go-singleadmin
+
+tasks:
+  setup:
+    desc: Initialize .env, install Go & Node dependencies, and seed database
+    cmds:
+      - '{{if eq OS "windows"}}powershell -Command "if (!(Test-Path .env)) { Copy-Item .env.example .env }"{{else}}test -f .env || cp .env.example .env{{end}}'
+      - go mod download
+      - npm install
+      - go run . artisan admin:init
+
+  init:
+    desc: Run GORM migrations and idempotent RBAC/super-admin seeder
+    cmds:
+      - go run . artisan admin:init
+
+  ts:gen:
+    desc: Generate resources/js/types/generated.d.ts from Go DTO structs
+    cmds:
+      - go run . artisan ts:generate
+
+  make:module:
+    desc: "Scaffold a full-stack admin CRUD module (usage: task make:module -- Product)"
+    cmds:
+      - go run . artisan make:admin-module {{.CLI_ARGS}}
+
+  dev:go:
+    desc: Run Go backend
+    cmds:
+      - go run .
+
+  dev:fe:
+    desc: Run Vite dev server with HMR
+    cmds:
+      - npm run dev
+
+  dev:
+    desc: Run backend and frontend dev servers in parallel
+    deps: [dev:go, dev:fe]
+
+  build:fe:
+    desc: Type-check and build production frontend assets into public/build
+    cmds:
+      - npm run build
+
+  build:
+    desc: Build single-file CGO-free production binary with embedded frontend assets
+    deps: [build:fe]
+    env:
+      CGO_ENABLED: '0'
+    cmds:
+      - go build -trimpath -ldflags="-s -w" -o dist/{{.BINARY_NAME}}{{if eq OS "windows"}}.exe{{end}} .
+
+  test:go:
+    desc: Run Go unit and integration tests
+    cmds:
+      - go test -v ./app/...
+
+  test:
+    desc: Run all backend tests and frontend typecheck
+    cmds:
+      - task: test:go
+      - npm run typecheck
+
+  lint:
+    desc: Run Go and frontend linters
+    cmds:
+      - golangci-lint run ./...
+      - npm run lint
+      - npm run typecheck
+
+  clean:
+    desc: Remove build artifacts and temporary files
+    cmds:
+      - '{{if eq OS "windows"}}powershell -Command "Remove-Item -Recurse -Force -ErrorAction SilentlyContinue dist, tmp"{{else}}rm -rf dist tmp{{end}}'
