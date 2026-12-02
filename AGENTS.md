@@ -9,7 +9,7 @@ This document defines the mandatory architecture rules, coding conventions, and 
 SingleAdmin is a **Modern Monolith** general-purpose admin panel that compiles into a single CGO-free binary:
 
 - **Backend**: Go 1.25+, Goravel v1.18.1 (Gin driver), GORM (`glebarez/sqlite` / MySQL / PostgreSQL via `.env`), `github.com/petaki/inertia-go`
-- **Frontend**: Vue 3 (`<script setup lang="ts">`), TypeScript, Inertia.js v2 (`@inertiajs/vue3`), Tailwind CSS v4, shadcn-vue (`reka-ui`), `vue-i18n`, `vue-sonner`, Lucide icons
+- **Frontend**: Vue 3 (`<script setup lang="ts">`), TypeScript, Inertia.js v3 (`@inertiajs/vue3`), Tailwind CSS v4, shadcn-vue (`reka-ui`), `vue-i18n`, `vue-sonner`, Lucide icons
 - **Single-Binary Packaging**: `embed.go` embeds `resources/inertia/app.html` and `public/build/*` via `go:embed`; development uses Vite HMR (`APP_ENV=local`), production serves embedded assets (`APP_ENV=production`).
 
 ### Directory Map
@@ -74,7 +74,7 @@ resources/
 
 ### 2.6 Framework & Library Pitfalls (Do Not Regress)
 - **Goravel v1.18.1 Middleware**: `contractshttp.Middleware` is an interface requiring both `Handle(contractshttp.Context)` and `Signature() string`.
-- **Inertia Root Template**: Keep `resources/inertia/app.html` outside `resources/views/` (Gin automatically parses `resources/views/`). The mount element MUST be `<div id="app" data-page="{{ marshal .page }}"></div>` (never `{{ .inertia }}`, which is SSR-only).
+- **Inertia Root Template (v3)**: Keep `resources/inertia/app.html` outside `resources/views/` (Gin automatically parses `resources/views/`). Inertia v3 requires `<script data-page="app" type="application/json">{{ marshal .page }}</script>` followed by `<div id="app"></div>` (and `<title data-inertia>` in `<head>`).
 - **Session Stability**: Do NOT call `sess.Regenerate()` in `Login`/`Logout` after `StartSession()` has already issued the session cookie.
 - **Toast Overlay**: Keep `import 'vue-sonner/style.css'` in `resources/js/app.ts` and render `<Toaster>` inside `<Teleport to="body">` so toasts never distort the sidebar layout.
 - **HTTP Request Timeout**: Keep `HTTP_REQUEST_TIMEOUT` configurable via `.env` (default `60` seconds in `config/http.go`); never revert it to 3 seconds.

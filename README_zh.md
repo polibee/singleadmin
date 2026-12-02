@@ -6,7 +6,7 @@
 
 [![Go Version](https://img.shields.io/badge/Go-1.25+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![Vue 3](https://img.shields.io/badge/Vue-3.5-4FC08D?logo=vue.js&logoColor=white)](https://vuejs.org/)
-[![Inertia.js](https://img.shields.io/badge/Inertia.js-v2-9553E9)](https://inertiajs.com/)
+[![Inertia.js](https://img.shields.io/badge/Inertia.js-v3-9553E9)](https://inertiajs.com/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![License](https://img.shields.io/github/license/polibee/singleadmin)](./LICENSE)
 
@@ -66,7 +66,7 @@
 ## 技术栈
 
 - **后端**：Go 1.25+、[Goravel](https://www.goravel.dev/) v1.18 (Gin)、[GORM](https://gorm.io/)、[petaki/inertia-go](https://github.com/petaki/inertia-go)、[robfig/cron](https://github.com/robfig/cron)、[go-redis](https://github.com/redis/go-redis)
-- **前端**：Vue 3 (`<script setup lang="ts">`)、TypeScript、Inertia.js v2、Tailwind CSS v4、shadcn-vue (`reka-ui`)、TanStack Table、`vue-i18n`、`vue-sonner`、Lucide Icons
+- **前端**：Vue 3 (`<script setup lang="ts">`)、TypeScript、Inertia.js v3、Tailwind CSS v4、shadcn-vue (`reka-ui`)、TanStack Table、`vue-i18n`、`vue-sonner`、Lucide Icons
 
 ---
 

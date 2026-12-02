@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title inertia>{{ .appName }}</title>
+  <title data-inertia>{{ .appName }}</title>
   {{ .viteTags }}
 </head>
 <body class="font-sans antialiased bg-background text-foreground">
-  <div id="app" data-page="{{ marshal .page }}"></div>
+  <script data-page="app" type="application/json">{{ marshal .page }}</script>
+  <div id="app"></div>
 </body>
 </html>
