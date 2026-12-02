@@ -16,6 +16,29 @@
 
 ---
 
+## 界面预览
+
+### 中文界面（`zh-CN`）
+
+| 仪表盘 | 用户管理（RBAC） |
+| :---: | :---: |
+| ![仪表盘](./docs/screenshots/zh/dashboard.png) | ![用户管理](./docs/screenshots/zh/users.png) |
+| **媒体库** | **登录界面** |
+| ![媒体库](./docs/screenshots/zh/media.png) | ![登录界面](./docs/screenshots/zh/login.png) |
+
+<details>
+<summary>查看英文界面截图（<code>en-US</code>）</summary>
+
+| Dashboard | User Management (RBAC) |
+| :---: | :---: |
+| ![Dashboard (EN)](./docs/screenshots/en/dashboard.png) | ![Users (EN)](./docs/screenshots/en/users.png) |
+| **Media Library** | **Sign In** |
+| ![Media Library (EN)](./docs/screenshots/en/media.png) | ![Login (EN)](./docs/screenshots/en/login.png) |
+
+</details>
+
+---
+
 ## 核心特性
 
 - **单文件极简交付（`go:embed` + `CGO_ENABLED=0`）**：开发态享受 Vite HMR 热更新，生产态将所有前端静态资源打包进单个跨平台 Go 可执行文件，拷贝即可运行。

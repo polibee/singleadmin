@@ -16,6 +16,29 @@ English | [简体中文](./README_zh.md)
 
 ---
 
+## Screenshots
+
+### English UI (`en-US`)
+
+| Dashboard | User Management (RBAC) |
+| :---: | :---: |
+| ![Dashboard (EN)](./docs/screenshots/en/dashboard.png) | ![Users (EN)](./docs/screenshots/en/users.png) |
+| **Media Library** | **Sign In** |
+| ![Media Library (EN)](./docs/screenshots/en/media.png) | ![Login (EN)](./docs/screenshots/en/login.png) |
+
+<details>
+<summary>View Chinese UI Screenshots (<code>zh-CN</code>)</summary>
+
+| 仪表盘 | 用户管理（RBAC） |
+| :---: | :---: |
+| ![Dashboard (ZH)](./docs/screenshots/zh/dashboard.png) | ![Users (ZH)](./docs/screenshots/zh/users.png) |
+| **媒体库** | **登录界面** |
+| ![Media Library (ZH)](./docs/screenshots/zh/media.png) | ![Login (ZH)](./docs/screenshots/zh/login.png) |
+
+</details>
+
+---
+
 ## Highlights
 
 - **Single-Binary Delivery (`go:embed` + `CGO_ENABLED=0`)**: Enjoy Vite HMR during development and embed all compiled frontend assets into a single cross-platform Go executable for production.
